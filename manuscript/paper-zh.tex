@@ -1,0 +1,315 @@
+\documentclass[11pt,a4paper,UTF8]{ctexart}
+\usepackage[a4paper,top=21mm,bottom=21mm,left=22.5mm,right=22.5mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,graphicx,xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\setsansfont{Noto Sans}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\setlength{\parskip}{0.25em}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{4em}
+\renewcommand{\topfraction}{0.93}
+\renewcommand{\bottomfraction}{0.84}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\allowdisplaybreaks[2]
+\urlstyle{same}
+\makeatletter
+\long\def\@makecaption#1#2{\vskip\abovecaptionskip\small #1.\ #2\par\vskip\belowcaptionskip}
+\makeatother
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\hypersetup{pdfauthor={},pdftitle={强积图的量子概率多重分形与对数时间信息尺度}}
+\title{\textbf{强积图的量子概率多重分形与对数时间信息尺度}}
+\author{}
+\date{2027 年 1 月 1 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+本文研究固定连通简单图的强积上的连续时间量子行走，建立长时概率结构与有限观测信息尺度之间的联系。利用乘法谱简并，得到长时平均位置概率的精确共享相位表示，并保留相干零能量贡献。证明长时平均概率与均匀分布的总变差对所有初始顶点一致趋于一，求得重复起点的 Rényi 信息维数及乘法谱秩控制的回返律。四环强积在符号度量下具有完整奇异性谱 \(f(a)=a\)（\(0\le a\le1\)）。固定哈密顿量范数后，回返概率、位置熵及与长时状态的距离均表现出共同的高斯对数时间过渡，并得到宏观二分下纯态 Rényi 纠缠与混合态量子互信息的相应极限。最后构造仅有全局匹配位移一位之差的两个普通图族，证明其概率尺度谱相同，而均匀混合性质完全相反。由此可知，局部概率指数谱不足以决定均匀量子读出的可行性。
+
+\end{abstract}
+\section{引言}\label{ux5f15ux8a00}
+
+酉量子行走的位置概率一般不会趋于定常分布。无限时间平均提供了另一种确定的观测量 \cite{r1,r2,r3,r4}；即使系统在某个特定时刻实现均匀混合，其长时平均仍可能显著非均匀。这引出两个相互关联的问题：长时概率结构怎样随系统规模增长而变化，其中哪些信息能够约束实际可实现的有限时间动力学？
+
+本文以固定有限连通简单图的强积序列为研究对象。k 重强积图的顶点是 k 个底图顶点组成的词，两个不同的顶点词相邻，当且仅当各对应坐标均相同或相邻。由同一个有限模型即可构造顶点数指数增长的普通图序列。平移单位矩阵后的邻接矩阵具有张量积谱结构 \cite{r5}，其中等能量的乘积简并决定了长时平均后保留下来的干涉项。
+
+量子毯和几何分形网络中的量子输运已有研究 \cite{r6,r7,r8}。本文的观测对象是顶点词上的实际长时位置测度，其局部指数以符号积度量为基础，无需假设欧氏分形几何。随机网络中的量子混合时间上界 \cite{r3} 提出了相关的有限观测问题，归一化 Laplace 量子行走与经典长时分布的比较 \cite{r4} 则采用不同的哈密顿量。本文利用普通强积邻接量子行走的精确乘法谱，研究随因子数增长而出现的概率和信息尺度律。
+
+本文分为三个相互关联的部分。定理 1--4 建立共享相位表示、Rényi 维数、谱秩回返律和与均匀分布的尖锐重叠渐近；定理 5--6 在固定哈密顿量范数的条件下确定位置概率与纠缠信息的共同对数时间过渡；定理 7 构造符号概率谱相同而均匀混合性质相反的两个普通图族。
+
+精确瞬时均匀混合要求某正时刻的整个转移矩阵均匀，精确随机时间均匀混合要求某个共同的正时间概率律使平均转移矩阵均匀。两种近似形式分别要求单一时刻或有限时间概率律使转移矩阵在固定有限维矩阵范数中任意逼近均匀矩阵 \cite{r9}。四种形式均要求同一个时间或时间律适用于所有起点。无限 Cesàro 平均为另一种固定观测协议。本文的随机时间观测在每次独立演化后仅采样一次，不涉及首达量子行走中的重复投影监测 \cite{r10}。
+
+\section{乘法谱去相干和真实概率尺度}\label{ux4e58ux6cd5ux8c31ux53bbux76f8ux5e72ux548cux771fux5b9eux6982ux7387ux5c3aux5ea6}
+
+\subsection{为什么强积图的乘法谱十分重要}\label{ux4e3aux4ec0ux4e48ux5f3aux79efux56feux7684ux4e58ux6cd5ux8c31ux5341ux5206ux91cdux8981}
+
+设固定连通简单图 G 的顶点数为 \(m\ge2\)，邻接矩阵为 A，记 \(B=I+A\)。k 重强积图的邻接矩阵为 \(A_k=B^{\otimes k}-I\)。取 \(\hbar=1\)，其瞬时位置转移概率与长时平均位置转移概率分别为 \[
+ P_{k,t}(y|x)=|\langle y|e^{-it A_k}|x\rangle|^2,\qquad
+ P_k(y|x)=\lim_{L\to\infty}\frac1L\int_0^L P_{k,t}(y|x)\,dt .
+\] 其中 x、y 是顶点词。\(A_{k}\) 中的单位矩阵项只改变整体相位，不影响位置概率。
+
+将 B 作谱分解 \(B=\sum_\lambda\lambda E_\lambda\)，记 \(Q=I-E_0\)，其中 \(E_{\lambda }\) 为相应谱投影。移去单位矩阵项后，张量本征态的能量等于 \(\lambda_1\cdots\lambda_k\)。例如，(3,1) 与 (1,3) 对应不同张量本征态，但乘积能量均为 3，二者的交叉项可以在时间平均后保留。记 \(\Gamma\) 为非零特征值生成的乘法群，\(\widehat\Gamma\) 为其紧字符群，h 为归一化 Haar 测度，并定义 \(K_\chi=\sum_{\lambda\ne0}\chi(\lambda)E_\lambda\)。长时位置概率因此具有以下分解。
+
+\textbf{定理 1（精确概率表示）。} 对任意长度 k 的输入、输出顶点词 x、y，实际无限时间 Cesàro 平均转移概率满足
+
+\[
+ P_k(y|x)=\left|\delta_{xy}-\prod_i Q(y_i,x_i)\right|^2+
+ \int_{\widehat\Gamma}\prod_i |K_\chi(y_i,x_i)|^2\,dh(\chi).
+\]
+
+两项的总质量分别为 \(1-\prod_i Q(x_i,x_i)\) 与 \(\prod_i Q(x_i,x_i)\)。若重复初态 \(x^{k}\) 在底图上不可见零模，则恰为共享潜在相位的积概率混合 \(\int p_\chi^{\otimes k}\,dh\)，\(p_\chi(y)=|K_\chi(y,x)|^2\)。
+
+证明：同一非零总能量的谱投影是所有具有该特征值乘积的张量投影之和；零能量投影为 \(I-Q^{\otimes k}\)。实际时间积分消去不同总能量的交叉项，字符正交性筛出的恰为乘积相同的项。零能量投影保持相干而单独处理。由 \(K_\chi^*K_\chi=Q\) 得总质量。\href{../strong-power-probability/MULTIPLICATIVE-DEPHASING.md}{补充 A，§1}。
+
+重复起点零模不可见时，字符积分给出以共同相位 \(\chi\) 为条件的独立同分布顶点词混合。对 \(\chi\) 平均后，各坐标具有由共享概率向量诱导的统计关联。潜在相位仅描述去相干概率，并不要求各因子具有不同的物理观测时刻。零模可见时须保留单独的相干贡献。
+
+\subsection{概率占据了多大的位置空间}\label{ux6982ux7387ux5360ux636eux4e86ux591aux5927ux7684ux4f4dux7f6eux7a7aux95f4}
+
+对于有限概率分布 P，正阶 Rényi 熵定义为 \(H_\alpha(P)\)=\(\log\bigl(\sum_y P(y)^\alpha\bigr)/(1-\alpha)\)（\(\alpha\ne1\)），\(\alpha=1\) 时为 Shannon 熵 \(H_1(P)=-\sum_y P(y)\log P(y)\)。本文采用自然对数。均匀分布在 \(m^k\) 个顶点上的熵为 \(k\log m\)，以此归一化便能比较不同层数的概率分布。低阶 Rényi 熵更容易感受到大量小概率位置的贡献，高阶 Rényi 熵则更受最大概率影响。
+
+总变差距离 \(\operatorname{TV}(P,Q)=\tfrac12\sum_y |P(y)-Q(y)|\) 衡量两个概率分布的不同程度。距离为零表示完全相同，趋于一表示越来越容易通过位置测量区分。与之对应，\(1-\operatorname{TV}(P,Q)=\sum_y\min(P(y),Q(y))\) 是两分布的重叠概率。
+
+\textbf{定理 2（信息维数与长时非均匀性）。} 记重复起点的 \(w=Q(x,x)>0\)，\(p_\chi=|K_\chi(\cdot,x)|^2/w\)。令 \(D_\alpha=\lim_{k\to\infty}H_\alpha(P_k)/(k\log m)\)。当 \(w=1\)，
+
+\[
+ D_\alpha=\begin{cases}
+ \max_\chi H_\alpha(p_\chi)/\log m,&0<\alpha<1,\\
+ \int H_1(p_\chi)dh/\log m,&\alpha=1,\\
+ 0,&\alpha>1.
+ \end{cases}
+\]
+
+若 \(0<w<1\)，则 \(\alpha \in (0,1)\) 时
+
+\[
+ D_\alpha=\max\left(0,\frac{\alpha\log w+(1-\alpha)\max_\chi H_\alpha(p_\chi)}
+ {(1-\alpha)\log m}\right),
+\]
+
+\(\alpha\ge1\) 时为零。对任意初始顶点词均有一致极限
+
+\[
+ \lim_{k\to\infty}\min_{x\in V(G)^k}\operatorname{TV}(P_k(\cdot|x),U_k)=1 .
+\]
+
+证明要点：条件独立位置样本按经验类型分组，类型数量仅以 k 的多项式增长；选取最大 Rényi 矩的潜在概率及其正质量邻域给出匹配的指数下界。Shannon 熵的类型标签代价为 \(O(\log k)\)。零模可见时回返由相干零能量项主导。不可见零模时，I+A 的严格 Perron 主谱及不同指数频率的唯一极值差排除了平坦相位在整个连通分支上恒成立，故潜在分布在均匀向量处无原子。任意顶点词至少有一个字母出现 \(k/m\) 次，使用这些坐标的经验频率即可将长时平均概率与均匀分布分离。底图有限保证一致性。\href{../strong-power-probability/MULTIPLICATIVE-DEPHASING.md}{补充 A，§§2,4}。
+
+总变差极限对所有初始顶点词一致，但不排除任何有限层在特定时刻或共同时间律下出现均匀混合。Rényi 维数刻画的是概率分布的另一性质：少量显著概率可以压低高阶熵，而大量小概率位置仍对低阶熵产生贡献。
+
+\subsection{量子行走回到出发点的概率}\label{ux91cfux5b50ux884cux8d70ux56deux5230ux51faux53d1ux70b9ux7684ux6982ux7387}
+
+回返概率提供了对谱算术结构的直接读出。
+
+\textbf{定理 3（回返的乘法谱秩律）。} 非零可见特征值按局域谱权 \(a_\lambda=E_\lambda(x,x)/w\) 取样，选参考 \(\lambda _*\)，其比值群为 \(T\times\mathbb Z^r\)。记 \(\tau=|T|\)，\(\Sigma\) 为自由整数坐标的协方差矩阵，则
+
+\[
+ P_k(x^k|x^k)=(1-w^k)^2+w^{2k}C_k,\qquad
+ C_k\sim\frac{1}{\tau(4\pi k)^{r/2}\sqrt{\det\Sigma}} .
+\]
+
+\(r=0\) 时按空行列式为一的约定理解。\(C_{k}\) 是两个独立长度 k 乘积相等的概率。字符积分只有单位字符处达到模长一；局部平方模为 \(1-\theta^\top\Sigma\theta+O(\|\theta\|^4)\)，利用标准格点局部极限定理机制的高斯积分即可得到首项常数。这里的 r 是可见特征值\textbf{比值的乘法自由秩}。\href{../strong-power-probability/MULTIPLICATIVE-DEPHASING.md}{补充 A，§3}。
+
+当 \(w=1\) 时，回返概率随 k 按 \(k^{-r/2}\) 的量级衰减，尽管顶点数随 k 指数增长；当 \(0<w<1\) 时，回返趋于一。乘法自由秩 r 不应与加法谱间隙秩混淆。
+
+\section{四环的完整概率多重分形及均匀重叠}\label{ux56dbux73afux7684ux5b8cux6574ux6982ux7387ux591aux91cdux5206ux5f62ux53caux5747ux5300ux91cdux53e0}
+
+\subsection{符号概率维数}\label{ux7b26ux53f7ux6982ux7387ux7ef4ux6570}
+
+当 \(w=1\) 时，一致的顶点词概率在无限符号空间上定义测度。将具有公共前缀长度 \ensuremath{\ell} 的两个不同词之间的距离定义为 \(m^{-\ell}\)。长度为 k 的圆柱集由固定前 k 个坐标的所有无限词组成，质量为 \(P_k(y_1,\ldots,y_k)\)。存在相应极限时，其局部概率维数定义为 \[
+ a(y)=\lim_{k\to\infty}\frac{-\log P_k(y_1,\ldots,y_k)}{k\log m}.
+\] 记 \(f(a)\) 为局部维数等于 a 的水平集在符号度量下的 Hausdorff 维数。对于潜在支撑中的 p，经验类型估计及其正质量邻域表明，典型词的局部概率维数为 \(H_1(p)/\log m\)，对应典型集合的 Hausdorff 维数相同。圆柱计数进一步给出 \(f(a)\le a\)。因此 \(f(a)=a\) 在可达到的熵值范围内成立。下面明确求出 \(C_4\) 的这一范围。
+
+\(C_4\) 的 B 谱在 Walsh 顺序中为 3、1、1、\(-1\)。潜在相位分两等权分支，特殊字母 d 分别为 00、11；\(\theta\) 在圆上均匀分布：
+
+\[
+ p_d=(5+3\cos\theta)/8,\quad p_{y\ne d}=(1-\cos\theta)/8 .
+\]
+
+当 \(\theta =0\) 时，特殊字母 d 的概率为一，其余三个字母的概率为零；当 \(\theta =\pi\) 时，四个字母的概率均为 \(1/4\)。潜在相位族因此连续连接点质量与均匀分布，熵值覆盖 0 至 log4，故完整局部维数谱为 \(f(a)=a\)（\(0\le a\le1\)），无其他局部维数。并有
+
+\[
+ D_\alpha=\begin{cases}
+ 1&0<\alpha<1,\\
+ (4\log2-\frac54\log3-\frac12)/\log4&\alpha=1,\\
+ 0&\alpha>1 .
+ \end{cases}
+\]
+
+\(D_1\approx0.648724676827\)，\(r=1\)、\(\tau=2\)、\(\Sigma=3/16\)，故回返 \(C_k\sim1/\sqrt{3\pi k}\)。\href{../strong-power-probability/MULTIPLICATIVE-DEPHASING.md}{补充 A，§§5--6}。
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.63\textheight,keepaspectratio]{figures/strong-power-probability-zh.pdf}
+\caption{四环强积的概率尺度律。 (a) 64 顶点 \(C_4^{\boxtimes3}\) 的实际 Cesàro 转移矩阵，横、纵轴分别为初始及终止顶点词，截断色标为 \(\log_2(N P_k(y\mid x))\)，\(N=64\)。(b) 利用精确谱权计算至深度 \(k=200\) 的归一化参与熵 \(H_\alpha/(k\log 4)\)，阶数 \(\alpha=1/2\)、1、2。(c) 符号度量下的解析奇异性谱 \(f(a)=a\)；该维数来自一致概率测度，而非图像盒计数。}
+\label{fig:strong-power-probability}\end{figure}
+
+\subsection{接近均匀分布的相位区域}\label{ux63a5ux8fd1ux5747ux5300ux5206ux5e03ux7684ux76f8ux4f4dux533aux57df}
+
+总变差趋于一只说明最终长时概率与均匀分布几乎不重叠，尚未给出重叠部分消失的速度。共享相位表示使这个问题回到有限维的底图概率空间。对所有坐标均为正的参照概率 u，定义 Fisher 距离 \(|p-u|_F^2=\sum_i(p_i-u_i)^2/u_i\)。记 \(M(s)=\nu\{|p-u|_F\le s\}\)，其中 \(\nu\) 为潜在概率向量的分布；\(M(s)\) 因此衡量有多少潜在相位使底图概率足够接近均匀。如果对任意固定 \(a>0\)，当 \(s\to0^+\) 时 \(M(as)/M(s)\to a^d\)，就称 M 在零处具有指数 d 的正则变化性质。
+
+\textbf{定理 4（与均匀分布的锐利重叠律）。} 对任意全支撑离散参照 u，定义 Fisher 距离 \(|p-u|_F^2=\sum_i(p_i-u_i)^2/u_i\)，\(M(s)\) 为潜在 p 的距离不超过 s 的概率。若 M 在零处以正指数 d 正则变化，\(R_k=\int p^{\otimes k}\,d\nu\)，则
+
+\[
+ 1-\operatorname{TV}(R_k,u^{\otimes k})\sim
+ M\left(\sqrt{d\log k/k}\right).
+\]
+
+\(C_4\) 和 \(C_5\) 的实际 Cesàro 概率分别满足
+
+\[
+ \begin{aligned}
+ 1-\operatorname{TV}(P_{4,k},U_{4,k})&\sim
+ \frac{2}{\pi6^{1/4}}(\log k/k)^{1/4},\\
+ 1-\operatorname{TV}(P_{5,k},U_{5,k})&\sim
+ \frac{5\sqrt5}{2\pi}\frac{\log k}{k}.
+ \end{aligned}
+\]
+
+证明要点：记 \(D(q\|u)\) 为 Kullback--Leibler 相对熵。经验频率 q 的似然比等于 \(\int \exp\{k[D(q\|u)-D(q\|p)]\}\,d\nu\)。在半径 \(c\sqrt{\log k/k}\)、\(c<\sqrt d\) 的小球内，Pinsker 不等式和正则变化使似然比一致小于一；更小先验球给混合概率的渐近下界。在半径 \(C\sqrt{\log k/k}\)、\(C>\sqrt d\) 的外部，Fisher 坐标的单位协方差和有限维中偏差上界使参照概率可忽略，混合概率则由更大的先验小球控制。两侧向 \(\sqrt d\) 夹逼。\(C_4\) 平坦点出现二阶退化，\(M(s)\sim 2s^{1/2}/(\pi 3^{1/4})\)；\(C_5\) 的四个平坦点均非退化，\(M(s)\sim 5\sqrt5\,s^2/(4\pi)\)。完整论证、四个相位点和 Jacobian 行列式见\href{../phase-information/OBSERVABLE-RANK-AND-OVERLAP.md}{补充 D，§§4--5}。贝叶斯检验、预测信息和奇异统计的基础方法见 \cite{r11,r12,r13}，并非本文原创。
+
+虽然四环和五环的总变差均趋于一，但重叠概率的衰减速度不同。\(C_4\) 平坦点的二阶退化与 \(C_5\) 非退化平坦点改变潜在相位的小球指数，定理 4 给出了相应衰减指数和首项常数。
+
+\section{有限观测的对数时间过渡}\label{ux6709ux9650ux89c2ux6d4bux7684ux5bf9ux6570ux65f6ux95f4ux8fc7ux6e21}
+
+\subsection{给不同规模的量子系统规定共同能标}\label{ux7ed9ux4e0dux540cux89c4ux6a21ux7684ux91cfux5b50ux7cfbux7edfux89c4ux5b9aux5171ux540cux80fdux6807}
+
+为了比较不同强积深度的有限观测时间，我们固定哈密顿量范数，这与采用归一化邻接矩阵研究量子混合时间的工作 \cite{r3} 一致。
+
+记 \(\rho=\|B\|\)，取 \(H_k=(B/\rho)^{\otimes k}\)，使 \(\|H_k\|=1\)。记普通强积图的邻接矩阵为 \(A_k\)，两项采用同一个归一化因子：\(H_k=\rho^{-k}(A_k+I)=\rho^{-k}A_k+\rho^{-k}I\)。因此，将 \(H_k\) 替换为 \(\rho^{-k}A_k\) 仅改变全局相位，不影响位置概率及纠缠熵。假设重复初态 x 不可见底图零模，即 \(E_0e_x=0\)。按局部谱权 \(E_\lambda(x,x)\) 对可见特征值 \(\lambda\) 取样，定义 \(Y=\log(\rho/|\lambda|)\)，\(\mu=\mathbb E Y>0\)，\(\sigma^2=\operatorname{Var}Y>0\)。归一化乘积能量的典型模长约为 \(\exp(-k\mu)\)，其对数具有 \(\sqrt k\) 量级的波动。相应的相位开始发生明显改变所需的时间与能量模长成反比。因此，令观测时间尺度 \(T_{k}\) 满足 \[
+ \log T_k=k\mu+z\sigma\sqrt k .
+\] 无量纲参数 z 描述对数观测时间相对于 \(k\mu\) 的偏离程度，以谱波动尺度 \(\sigma\sqrt{k}\) 为单位。
+
+实际观测时刻设为 \(t=T_kV\)，其中 V 服从固定的绝对连续概率律。例如，V 在 {[}0,1{]} 上均匀取值便对应通常的有限时间窗平均。实际正时间观测可选取支撑在非负时间上的 V。记 \(\rho_{k,T}\) 为这种观测下演化纯态密度矩阵的平均值，\(P_{k,T}\) 为其位置对角概率；记 \(\rho_{k,\infty}\)、\(P_{k,\infty}\) 为相应的无限 Cesàro 平均。量子迹距离定义为 \(d_{\rm tr}(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1\)，\(\Phi\) 为标准正态分布函数，\(\nu\) 为定理 1 的潜在概率向量分布；\(D_1(\infty)\) 表示定理 2 的长时 Shannon 维数。
+
+\subsection{四个观测量的高斯过渡}\label{ux56dbux4e2aux89c2ux6d4bux91cfux7684ux9ad8ux65afux8fc7ux6e21}
+
+\textbf{定理 5（高斯对数时间轮廓）。} 固定 \(z\in R\)，\(p=1-\Phi(z)\)，则
+
+\[
+ \begin{aligned}
+ d_{\rm tr}(\rho_{k,T},\rho_{k,\infty}) &\longrightarrow p,\\
+ \operatorname{TV}(P_{k,T},P_{k,\infty}) &\longrightarrow p,\\
+ P_{k,T}(x^k)&\longrightarrow p^2,\\
+ \frac{H(P_{k,T})}{k\log m}&\longrightarrow(1-p)D_1(\infty).
+ \end{aligned}
+\]
+
+位置经验频率的弱极限为 \(p\delta_{e_x}+(1-p)\nu\)，其中 \(e_x\) 为集中在初始字母 x 处的概率向量。对任意固定前缀长度 \ensuremath{\ell}，其边缘分布收敛至 \(p\delta_{x^\ell}+(1-p)P_\ell(\cdot\mid x^\ell)\)。另一情形是初态具有正的零能量谱权，此时实际位置分布一致地（对所有观测时刻而言）趋于初始点质量，归一化 Shannon 熵趋于零。
+
+在过渡中心 \(z=0\)，两种距离均趋于 \(1/2\)，回返概率趋于 \(1/4\)，Shannon 维数趋于 \(D_1(\infty)/2\)。这一过渡连接位置局域化与一般非均匀的长时平均概率测度。
+
+证明分为三个环节。
+
+第一，虽然本征态数量随 k 指数增长，但不同乘积能量的种类仅按多项式增长。利用固定代数谱的对数线性形式下界 \cite{r14,r15}，将严格相等的能量合并后，任意两个不同的非零归一化乘积能量 e、f 满足相对间隙下界 \(|e-f|\ge c(k+2)^{-C}\max(|e|,|f|)\)。
+
+第二，依据对数能量将谱分为相干慢区和退相干快区。对 k 个独立 Y 的和应用中心极限定理，得到两区的谱质量分别趋于 p 和 \(1-p\)，而宽度为 \(O(\log k)\) 的过渡壳质量趋于零。利用有限时间 Fourier 积分控制快区交叉项。该估计先对有界分段常时间密度成立，再通过 \(L^{1}\) 逼近推广到任意固定绝对连续密度。
+
+第三，证明慢区的相干部分在位置空间主要集中于起始顶点词附近。以其余谱因子为条件并使用 Berry--Esseen 界，得到单坐标偏离初始字母的概率为 \(O(k^{-1/2})\)，因此慢区的位置概率集中在一个子指数大小的 Hamming 区域。长时 Cesàro 概率分配到任意这种区域的质量趋于零，由此得到距离的相应下界；回返的相干振幅为慢区谱质量，而快区最大的退相干能量原子趋于零。结合固定前缀边缘分布和经验类型的熵估计，即可得到其余极限。\href{../finite-observation/LOG-TIME-CROSSOVER.md}{补充 B，§§1--5}给出完整推导。
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.63\textheight,keepaspectratio]{figures/log-time-crossover-zh.pdf}
+\caption{有限窗口中的高斯过渡与受控转移。 (a) 回返概率，(b) 位置概率与 Cesàro 分布的总变差，(c) Shannon 信息维数 \(H/\log N\)；横轴为 \(z=(\log T-k\mu)/(\sigma\sqrt{k})\)，观测时刻在 {[}0,T{]} 内均匀取值。\(C_4\) 的 \(\mu=3\log3/4\)、\(\sigma=\sqrt3\,\log3/4\)；\(C_5\) 的 \(\mu=4\log3/5\)、\(\sigma^2=4(\log3)^2/25+4(\log\phi)^2/5\)，\(\phi=(1+\sqrt{5})/2\)。实线为定理 5 的解析极限，标记为有限谱计算。(d) 在 \(z=0\) 时，模型哈密顿量中的附加对易匹配耦合 \(gS_c\) 随 \(\gamma=gT\) 变化，实现从初始顶点向远端顶点的概率转移。曲线与 \(k=256\) 的有限计算对应\href{../finite-observation/LOG-TIME-CROSSOVER.md}{补充 B，§6}的解析转移律；可连续调节的耦合不同于固定无权图的修改。}
+\label{fig:log-time-crossover}\end{figure}
+
+\subsection{单次纯态纠缠与平均态中的关联}\label{ux5355ux6b21ux7eafux6001ux7ea0ux7f20ux4e0eux5e73ux5747ux6001ux4e2dux7684ux5173ux8054}
+
+强积图的各坐标也对应哈密顿量希尔伯特空间的张量因子。将它们分成两个区块。在某个具体时刻，全局状态是纯态，任意一个区块约化密度矩阵的本征值组成 Schmidt 概率分布。其 Rényi 熵记为 \(S_{\alpha }\)（\(S_{1}\) 即冯诺依曼熵），纯度为这些概率平方之和。
+
+若先对不同时刻的全局密度矩阵求平均，则所得为混合态。此时两个区块之间的总关联用量子互信息 \(I(A:B)=S(\rho_A)+S(\rho_B)-S(\rho_{AB})\) 度量，S 表示冯诺依曼熵。可分的混合态仍然可能具有非零互信息。下面的定理同时研究这两种不同的观测量。
+
+\textbf{定理 6（纠缠与信息尺度）。} 将 k 个坐标分成 a、b 两区且 \(a/k\to\eta\in(0,1)\)。在定理 5 的有限窗口内，真实单次纯态纠缠 Rényi 熵 \(S_{\alpha }\) 以概率及均值意义满足
+
+\[
+ \frac{S_\alpha}{\log k}\longrightarrow
+ \begin{cases}
+ r/2,&0<\alpha<1,\\
+ (r/2)\Phi(z),&\alpha=1,\\
+ 0,&\alpha>1 .
+ \end{cases}
+\]
+
+平均纯度极限为 \(\Pr\{\sqrt\eta\min(Z_1,Z_2)+\sqrt{1-\eta}\min(Z_3,Z_4)>z\}\)，\(Z_{i}\) 独立标准正态。长时平均密度矩阵在因子坐标中完全可分，其量子互信息却为 \((r/2)\log k+O(1)\)；有限窗口中的混合态量子互信息除以 \(\log k\) 的极限为 \((r/2)\Phi(z)\)。
+
+这个结果揭示了纯态约化谱的不同部分如何变化。低阶熵感受到已经出现的大量小 Schmidt 权重，高阶熵仍受到相干部分的大 Schmidt 权重控制；冯诺依曼熵兼顾两方面，因而具有高斯过渡。对全局密度矩阵进行长时平均后，所得混合态是可分的，这并不表示各时刻的演化纯态失去了纠缠。平均态的两个区块仍有统计关联，因此量子互信息可以保留对数增长项。
+
+证明要点：先按两个区块各自相等的局域能量合并本征态。这样，在局域基底变换和整体相位约定下，真实纯态的系数矩阵可以写为 \(M_{ef}=\sqrt{p_a(e)p_b(f)}\,\exp(itef)\)，其中 \(p_{a}\)、\(p_{b}\) 是初态谱权决定的各区块乘积能量分布。Schmidt 概率的求解由此转化为一个以不同能量为索引的矩阵问题。
+
+纯度可以写成对四个独立能量抽样的干涉因子 \(\exp(it(e-e')(f-f'))\) 求平均。无限时间下，仅当两个能量差至少有一个为零时相应项才会保留，所以平均纯度准确等于 \(C_a+C_b-C_a C_b\)。
+
+对于有限时间窗，沿两个区块的对数能量轴划分矩形区域。快矩形由相对间隙界保证较小的平均纯度，慢矩形近似积纯态。任意一个正质量快矩形通过奇异值压缩提供 \(\alpha<1\) 的熵下界；慢矩形提供不会消失的 Schmidt 权重，令 \(\alpha>1\) 的对数主阶为零。通过有限标签熵界，将冯诺依曼熵的系数夹在快区质量和非慢区质量之间。再对四个独立能量应用联合中心极限定理，得到平均纯度极限。
+
+对全局态进行长时平均时，字符积分给出张量积纯态的混合，因此平均态完全可分，其谱权由总乘积能量决定。联合谱熵及各区块谱熵决定长时互信息。在有限窗口中，借助同样的相干与退相干划分，得到联合熵和两个边缘熵的领先项均为 \((r/2)\Phi(z)\log k\)，从而得到量子互信息极限。完整论证见\href{../entanglement/ENTANGLEMENT-CROSSOVER.md}{补充 C}和\href{../phase-information/OBSERVABLE-RANK-AND-OVERLAP.md}{补充 D，§3}。本文借鉴相位随机态的平均纯度方法 \cite{r16}，但相位由确定的哈密顿量产生，并未假定独立随机相位。
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.63\textheight,keepaspectratio]{figures/entanglement-crossover-zh.pdf}
+\caption{纠缠与经典位置关联。 (a) 单次纯态冯诺依曼纠缠熵的均值，(c) 过渡中心 \(z=0\) 的各阶 Rényi 纠缠熵均值，均以 \(C_4\) 的 \(\tfrac12\log k\) 归一化；(b) 有限对数时间的平均纯度。\(C_4\) 图采用等分区块，纯态抽样用均值\(\pm\)标准误表示，解析极限见定理 6。(d) \(C_4\) 和 \(C_5\) 的无限时间平均纯度，分别利用精确乘积能量计数对比 \(k^{-1/2}\) 和 \(k^{-1}\) 谱秩幂律。(e) 两坐标回返指示量协方差的解析轮廓 \((1-p)\tfrac{13}{128}+p(1-p)\tfrac{25}{64}\)，其峰值高于 Cesàro 值，推导见\href{../entanglement/ENTANGLEMENT-CROSSOVER.md}{补充 C，§8}。(f) 对比单次纯态纠缠与平均态的可分性及非零互信息。图中为理论计算结果，非实验数据；二分对象为张量坐标。}
+\label{fig:entanglement-crossover}\end{figure}
+
+与之相关的另一个问题是，仅依靠位置测量可以提取多少潜在相位信息。补充 D 研究这一可观测秩问题：长时经典位置互信息的对数系数为 \(d_{\rm av}/2\)，其中 \(d_{\rm av}\) 为潜在相位到概率映射各连通分支的一般 Jacobian 秩的平均值。该补充同时讨论满秩条件和有符号哈密顿量中信息丢失、通过不同初态恢复信息的例子。贝叶斯预测信息的对数增长律已有研究 \cite{r11,r12}。这些补充解析结果有助于解释位置读出，具体条件及证明单列于补充材料。
+
+\section{相同概率谱与相反的混合性质}\label{ux76f8ux540cux6982ux7387ux8c31ux4e0eux76f8ux53cdux7684ux6df7ux5408ux6027ux8d28}
+
+为判断概率尺度谱能否确定均匀混合性质，以下以二元凯莱图的混合时刻判据和未加扰动的四环强积混合结果为基础 \cite{r17,r18}。与 Kronecker 图上的量子搜索 \cite{r17} 不同，这里的构造改变的是普通无标记点图的邻接矩阵。
+
+将四环的四个顶点表示为两位二进制数。于是 \(X_k=C_4^{\boxtimes k}\)（\(k\ge2\)）的顶点可以写为 \((\mathbb F_2^2)^k\) 中的词。在二进制意义下，将每个顶点与加上同一个固定非零位移所得的顶点配对；如果原图中不存在这种边，就相当于为原图添加一个完美匹配。考虑位移 \(c_+=(11,\ldots,11)\) 与 \(c_-=(11,\ldots,11,01)\)。前者翻转 \(2k\) 个二进制位，后者翻转 \(2k-1\) 个。两种修改均为每个顶点增加一条无权连接，所得图均连通且度为 \(3^k\)，仅有位移向量中的一个二进制位不同。
+
+\textbf{定理 7（混合开关）。} 两种修改后的图均保留 \(C_4\) 强积的完整局部指数谱与所有正阶 Rényi 维数。偶位移图的瞬时均匀混合时刻恰为奇数倍 \(\pi/4\)，四种单时间/随机时间与精确/近似模式均成立；奇位移图四种模式全部不成立。两种图的长时回返分别渐近于 \((3\pi k)^{-1/2}\) 和其一半。
+
+这里相同的是概率尺度谱，不是邻接谱或转移矩阵的逐点取值。两图具有相同的度和顶点数，却具有相反的混合性质。
+
+证明要点：全局匹配与原邻接对易，且在两点平移胞元内作用，因此各胞元的质量在任意时刻及任意共同时间律下严格保持。中心非负 Fourier 读出锁定成功混合的时间律到奇数倍 \(\pi/4\)。此时二元 Gram 矩阵只发生秩一更新，恰在位移偶权时可逆；奇权情形允许的时刻均得到同一个非均匀概率型。周期轨道及其紧凸包排除近似模式；形式化证明中的显式线性分离泛函还给出相对于均匀目标的正间隔障碍。完整局部指数的保持比熵相同更强：原强积能量为 \(\pm 3^{a}\)，只有 \(a\leq 1\) 的低能量类可能因匹配而合并，Walsh 系数和 Parseval 给出这些类相对于原概率的一致 \(O(k^2(4/5)^k)\) 界。由此可将两种修改后的长时概率与原图进行逐点多项式因子比较；末坐标交换的概率比也由反正弦先验矩控制在多项式量级内。因此实际圆柱指数不变，弱圆柱极限相同。有限层概率不必严格构成一致的射影族。\href{../coupling-stability/COUPLING-STABILITY.md}{补充 E}。
+
+\begin{center}\begin{minipage}{0.98\linewidth}\centering\makeatletter\def\@captype{figure}\makeatother
+\includegraphics[width=0.98\linewidth,height=0.63\textheight,keepaspectratio]{figures/coupling-probability-panels-zh.pdf}
+\caption{64 顶点图的匹配诱导混合开关。 三列依次为原始 \(C_4^{\boxtimes3}\)、偶匹配 \(c_+=(11,11,11)\) 及奇匹配 \(c_-=(11,11,01)\)，度分别为 26、27、27。三行依次为邻接矩阵、\(t=\pi/4\) 的瞬时概率及长时 Cesàro 概率。瞬时概率色标为 \(N P_{k,t}(y\mid x)\)，Cesàro 概率色标为 \(\log_2(N P_k(y\mid x))\)，每个概率矩阵的行索引为终止顶点。两种修改图具有相同的渐近参与维数，但混合性质相反。\href{../coupling-stability/coupling-scale.svg}{补充尺度图}给出有限深度的熵及归一化回返比较。}
+\label{fig:coupling-probability-panels}\end{minipage}\end{center}
+
+\section{讨论}\label{ux8ba8ux8bba}
+
+本文的主要结果由谱结构、概率尺度和实际观测三个环节联系起来。乘积能量的严格简并使一部分干涉在长时平均后保留，形成共享相位的概率混合；潜在相位的局部几何决定概率维数及与均匀分布的重叠；同一乘法谱又在有限观测时间内产生高斯对数时间过渡及相应的纠缠信息尺度。定理 7 给出了这些信息的局限性：即使知道完整的奇异性谱和 Rényi 维数，也无法单独确定是否存在均匀读出。
+
+本文的极限均在底图固定、强积层数增加的条件下研究。有限窗口定理依赖合理的能量归一化，其谱间隙估计针对代数谱，不直接推广到任意具有超越谱的哈密顿量。概率奇异性谱定义在顶点词的符号度量中，不涉及欧氏空间的分形维数，也不宣称已经实现实验测量。
+
+对易扰动下的胞元质量保持机制，不可直接推广到任意无序扰动。例如，补充 E 的 Duhamel 估计以 \(T_k^2\|[H_k,K_k]\|\to0\) 及胞元大小为子指数增长为充分条件，适用于有限观测时间窗，不能据此推断扰动后的无限 Cesàro 平均态保持不变，也不意味着对环境退相干具有普遍稳定性。
+
+\section*{补充材料和来源}\label{ux8865ux5145ux6750ux6599ux548cux6765ux6e90}
+\addcontentsline{toc}{section}{补充材料和来源}
+
+A \href{../strong-power-probability/MULTIPLICATIVE-DEPHASING.md}{乘法谱去相干与维数}；B \href{../finite-observation/LOG-TIME-CROSSOVER.md}{有限时间窗}；C \href{../entanglement/ENTANGLEMENT-CROSSOVER.md}{纠缠尺度}；D \href{../phase-information/OBSERVABLE-RANK-AND-OVERLAP.md}{相位可观测信息及均匀重叠}；E \href{../coupling-stability/COUPLING-STABILITY.md}{对易耦合与开关图}。
+
+引用编号与\href{PAPER.en.md\#references}{英文版}一致，保留全部原文链接。源文件、复现状态与每项主定理的形式化范围见\href{../verification/CI-REPORT.md}{验证记录}及\href{CERTIFICATION-MAP.md}{主定理认证对应表}。全部有限计算仅作复核，解析证明不依赖逐图枚举。
+
+\begin{thebibliography}{18}\small\raggedright
+\bibitem{r1} C. Godsil, J. Combin. Theory Ser. A 120, 1649--1662 (2013). \href{https://doi.org/10.1016/j.jcta.2013.05.006}{doi:10.1016/j.jcta.2013.05.006}.
+\bibitem{r2} G. Coutinho, C. Godsil, K. Guo and H. Zhan, \emph{A New Perspective on the Average Mixing Matrix}, Electron. J. Combin. 25(4), P4.14 (2018). \href{https://doi.org/10.37236/7867}{doi:10.37236/7867}.
+\bibitem{r3} S. Chakraborty, K. Luh and J. Roland, \emph{How Fast Do Quantum Walks Mix?}, Phys. Rev.~Lett. 124, 050501 (2020). \href{https://doi.org/10.1103/PhysRevLett.124.050501}{doi:10.1103/PhysRevLett.124.050501}.
+\bibitem{r4} M. Faccin, T. Johnson, J. Biamonte, S. Kais and P. Migdał, \emph{Degree Distribution in Quantum Walks on Complex Networks}, Phys. Rev.~X 3, 041007 (2013). \href{https://doi.org/10.1103/PhysRevX.3.041007}{doi:10.1103/PhysRevX.3.041007}.
+\bibitem{r5} N. Obata, Interdisciplinary Information Sciences 22, 143--146 (2016), \emph{Quantum Probability Aspects to Lexicographic and Strong Products of Graphs}. \href{https://doi.org/10.4036/iis.2016.S.01}{doi:10.4036/iis.2016.S.01}.
+\bibitem{r6} O. Mülken and A. Blumen, Phys. Rev.~E 71, 036128 (2005). \href{https://doi.org/10.1103/PhysRevE.71.036128}{doi:10.1103/PhysRevE.71.036128}.
+\bibitem{r7} T. Bannink and H. Buhrman, \emph{Quantum Pascal's Triangle and Sierpinski's carpet}, arXiv:1708.07429. \href{https://arxiv.org/abs/1708.07429}{arXiv:1708.07429}.
+\bibitem{r8} X.-Y. Xu, X.-W. Wang, D.-Y. Chen, C. Morais Smith and X.-M. Jin, \emph{Quantum transport in fractal networks}, Nat. Photonics 15, 703--710 (2021). \href{https://doi.org/10.1038/s41566-021-00845-4}{doi:10.1038/s41566-021-00845-4}; compare A. Rojo-Francàs, P. Pansari, U. Bhattacharya, B. Juliá-Díaz and T. Grass, \emph{Anomalous quantum transport in fractal lattices}, Commun. Phys. 7, 259 (2024), \href{https://doi.org/10.1038/s42005-024-01747-x}{doi:10.1038/s42005-024-01747-x}.
+\bibitem{r9} G. Coutinho and K. Guo, \emph{Selected open problems in continuous-time quantum walks}, \href{https://doi.org/10.1515/spma-2024-0025}{doi:10.1515/spma-2024-0025}.
+\bibitem{r10} P. Singh, D. A. Kessler and E. Barkai, \emph{Transition in Splitting Probabilities of Quantum Walks}, Phys. Rev.~Lett. 137, 090405 (2026). \href{https://doi.org/10.1103/gvzq-n573}{doi:10.1103/gvzq-n573}.
+\bibitem{r11} B. S. Clarke and A. R. Barron, \emph{Information-theoretic asymptotics of Bayes methods} (1990). \href{https://ieeexplore.ieee.org/document/54897/}{source}.
+\bibitem{r12} W. Bialek, I. Nemenman and N. Tishby, Neural Comput. (2001). \href{https://doi.org/10.1162/089976601753195969}{doi:10.1162/089976601753195969}.
+\bibitem{r13} J. Lin, C. Uhler, B. Sturmfels and P. Bühlmann, \emph{Hypersurfaces and their singularities in partial correlation testing} (2014). \href{https://doi.org/10.1007/s10208-014-9205-0}{doi:10.1007/s10208-014-9205-0}; V. E. Johnson and D. Rossell, \emph{On the use of non-local prior densities in Bayesian hypothesis tests} (2010). \href{https://doi.org/10.1111/j.1467-9868.2009.00730.x}{doi:10.1111/j.1467-9868.2009.00730.x}.
+\bibitem{r14} A. Baker and G. Wüstholz, J. Reine Angew. Math. 442, 19--62 (1993). \href{https://doi.org/10.1515/crll.1993.442.19}{doi:10.1515/crll.1993.442.19}.
+\bibitem{r15} E. M. Matveev, \emph{An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II}, Izv. Math. 64, 1217--1269 (2000). \href{https://doi.org/10.1070/IM2000v064n06ABEH000314}{doi:10.1070/IM2000v064n06ABEH000314}.
+\bibitem{r16} Y. Nakata, P. S. Turner and M. Murao, Phys. Rev.~A 86, 012301 (2012). \href{https://doi.org/10.1103/PhysRevA.86.012301}{doi:10.1103/PhysRevA.86.012301}.
+\bibitem{r17} A. Glos and T. G. Wong, Phys. Rev.~A 98, 062334 (2018). \href{https://doi.org/10.1103/PhysRevA.98.062334}{doi:10.1103/PhysRevA.98.062334} (quantum search on Kronecker graphs); C. Godsil and H. Zhan, Electron. J. Combin. (2017), \href{https://doi.org/10.37236/6855}{doi:10.37236/6855} (Cayley clocks).
+\bibitem{r18} Prior project QWM-11, \href{https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing}{project archive}; QWM-09, \href{https://github.com/Quantum4242/hamming-cayley-uniform-mixing}{project archive}.
+\end{thebibliography}
+\section*{形式化认证边界}\label{ux5f62ux5f0fux5316ux8ba4ux8bc1ux8fb9ux754c}
+\addcontentsline{toc}{section}{形式化认证边界}
+
+本文七项编号主定理及四环的完整符号奇异性谱均已在各自的数学假设范围内获得 Lean 机器检验证明。当前源码包含 331 个研究模块和 1,294 项显式项目公理审计，各模块已在本地完成编译，并通过官方内核独立复核。针对锁定依赖及源码快照的 GitHub Actions 全新独立重放已通过（\href{../verification/CI-REPORT.md}{运行 53111258244}）：含复用的 CyclePilotMatrix 模块在内，332 个源码哈希、编译及官方内核检查均通过；1,299 项显式公理审计（研究模块 1,294 项、复用模块 5 项）未发现非标准公理。一般代数谱间隙的形式化采用 Javier Cobos del Álamo 等贡献者实现的、已锁定 v0.1.0 版本的 Matveev 带符号下界 \cite{r15}，见\href{../lean/MATVEEV-DEPENDENCY.md}{依赖说明}。各主定理与机器检验证明的对应关系见\href{CERTIFICATION-MAP.md}{认证范围表}。第 3 节的一般支撑结论、可观测秩等未在表中获得对应认证的补充结果，仍保留独立的解析或计算证据标记。形式化认证不等同于独立人类同行评审。
+
+\section*{研究协作与 AI 使用声明}\label{ux7814ux7a76ux534fux4f5cux4e0e-ai-ux4f7fux7528ux58f0ux660e}
+\addcontentsline{toc}{section}{研究协作与 AI 使用声明}
+
+本研究由独立研究者提出并指导普通图概率分形的研究方向，并提出与统计力学及信息论相结合的思路。研究过程中与 GPT-6.3 Astra 和 ChatGPT Dot 开展协作，AI 参与数学推导、Lean 形式化、计算复核、文献调研和稿件整理。完整证明尚未获得独立人类审查。
+
+\end{document}

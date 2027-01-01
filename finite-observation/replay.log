@@ -1,0 +1,2 @@
+PASS local replay: 572 numeric entries, largest absolute difference 1.6109336087311021e-13.
+Exact integer shift-count totals, finite-window mass normalization, dual return checks and paired coarse invariance all passed. Floating-point window calculations; no Lean certification.

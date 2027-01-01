@@ -1,0 +1,1009 @@
+name = "FractalMixing"
+version = "0.1.0"
+defaultTargets = ["FractalProduct", "FractalCesaro", "FractalPhysical", "FractalCollision", "FractalBridge", "FractalPurity", "FractalCoarse", "FractalHaar", "FractalHaarPhysical", "FractalSpectral", "FractalNormalization", "FractalC4Gap", "FractalEmpirical", "FractalTest", "FractalMixture", "FractalMixtureLimit", "FractalPhysicalLimit", "FractalNoAtom", "FractalPhaseAnalytic", "FractalRowLimit", "FractalPhaseRigidity", "FractalGroupedOrbit", "FractalPerron", "FractalMarginal", "FractalAllStarts", "FractalReturnRate", "FractalRenyiHigh", "FractalTypes", "FractalRenyiLow", "FractalEntropyFinite", "FractalShannon", "FractalRankReturn", "FractalCharacteristicPeak", "FractalDensitySpectrum", "FractalDensityMarginals", "FractalWindowKernel", "FractalLatticeMoment", "FractalInformationBounds", "FractalLatticeEntropy", "FractalSignedLattice", "FractalC4SignedGrid", "FractalIIDMoments", "FractalCollisionEntropy", "FractalLaplace", "FractalGaussian", "FractalFourierCube", "FractalRatioLattice", "FractalLocalLimit", "FractalLogBasis", "FractalT3", "FractalEnergyEntropy", "FractalCut", "FractalMutualLimit", "FractalSeparable", "FractalC4Limit", "FractalSwitchCollision", "FractalSwitchBounds", "FractalSwitchReturn", "FractalMatching", "FractalQuarter", "FractalSwitchClock", "FractalOddWitness", "FractalLag", "FractalForce", "FractalClockSeparation", "FractalFourModes", "FractalPairMass", "FractalPairEntropy", "FractalSwitchEntropy", "FractalSwitchPointwise", "FractalSwitchPhysicalPointwise", "FractalPolynomialBound", "FractalC4Sectors", "FractalC4Relative", "FractalSwitchRelativeLimit", "FractalSwitchSlotRatio", "FractalSwitchLocalTransfer", "FractalCylinderMarginal", "FractalCylinderLimit", "FractalTimeGrouping", "FractalTimeShell", "FractalTimePhysical", "FractalOverlapChernoff", "FractalOverlapFisher", "FractalOverlapAnnuli", "FractalLatentCircle", "FractalLatentExponent", "FractalLatentRange", "FractalFisherGeometry", "FractalFisherHaar", "FractalFisherLatent", "FractalFiniteInfoPurity", "FractalFiniteInfoTiming", "FractalFiniteInfoProfile", "FractalFiniteInfoGap", "FractalFiniteInfoGapTransfer", "FractalCylinderMeasure", "FractalFiniteInfoEndToEnd", "FractalFisherC5", "FractalLatentLogIntegral", "FractalOverlapLikelihood", "FractalSymbolicHausdorffUpper", "FractalTimeCLT", "FractalFiniteInfoRectangles", "FractalFiniteInfoWeakMin", "FractalFisherC5Jacobian", "FractalLatentEntropy", "FractalLatentHausdorffLower", "FractalOverlapLikelihoodMix", "FractalSymbolicUpperEndpoint", "FractalTimeLogProfile", "FractalFiniteInfoAtoms", "FractalFiniteInfoEntropySpectrum", "FractalFisherC5Constant", "FractalLatentShannon", "FractalOverlapScale", "FractalTimeAntiConcentration", "FractalTimeLocalLeak", "FractalFiniteInfoBlockProfile", "FractalFiniteInfoEntropyGram", "FractalFisherLocalVolume", "FractalOverlapLower", "FractalOverlapSqueeze", "FractalFiniteInfoScaledCLT", "FractalFisherC5Local", "FractalOverlapUpper", "FractalFiniteInfoWordProfile", "FractalFisherLocalSmall", "FractalOverlapSharp", "FractalFisherGlobal", "FractalOverlapRegularVariation", "FractalFisherC5Global", "FractalOverlapPowerBall", "FractalOverlapC4", "FractalOverlapC4Constant", "FractalArithmeticPowers", "FractalFiniteInfoEntropyRenyi", "FractalFisherC5Arithmetic", "FractalFisherC5Prior", "FractalLatentHausdorffBernoulli", "FractalOverlapPowerConstant", "FractalOverlapRVLog", "FractalSymbolicPhysical", "FractalTimeReturn", "FractalArithmeticPhysical", "FractalFiniteInfoEntropyMixture", "FractalFisherC5Physical", "FractalLatentHausdorffEndpoint", "FractalOverlapRVFull", "FractalArithmeticLimit", "FractalFiniteInfoEntropyConcavity", "FractalFisherC5Actual", "FractalOverlapRVEndpoint", "FractalSwitchSpectrum", "FractalFiniteInfoEntropyFlags", "FractalFiniteInfoEntropyPartition", "FractalFisherC5Semantics", "FractalArithmeticReturn", "FractalArithmeticRatio", "FractalFiniteInfoEntropyContinuity", "FractalTimeBlockMatch", "FractalTimeSlowBlock", "FractalTimeBallSize", "FractalTimeHamming", "FractalOverlapC5", "FractalArithmeticPolynomial", "FractalFiniteInfoEntropyError", "FractalFiniteInfoEntropyMixedFlags", "FractalFiniteInfoEntropyMixedBlocks", "FractalFiniteInfoEntropyTimingDensity", "FractalArithmeticGroupedPoly", "FractalArithmeticField", "FractalTimeWordLeak", "FractalTimeLawStability", "FractalFiniteInfoEntropyDensityBounds", "FractalArithmeticDepth", "FractalTimeWordConcentration", "FractalTimeLawSmooth", "FractalFiniteInfoEntropyGrouping", "FractalTimeLawMoments", "FractalFiniteInfoEntropyTimedBlocks", "FractalFiniteInfoEntropyThreshold", "FractalFiniteInfoEntropyTruncation", "FractalFiniteInfoEntropyScale", "FractalFiniteInfoEntropyMarginals", "FractalArithmeticSpectrum", "FractalArithmeticMatveev", "FractalFiniteInfoEntropyCommonMass", "FractalArithmeticMatveevPhysical", "FractalArithmeticMatveevGrouping", "FractalArithmeticMatveevT6", "FractalFiniteInfoEntropyClockContinuity", "FractalArithmeticMatveevGeneral", "FractalTimeTVLimit", "FractalTimeDephasedWord", "FractalFiniteInfoEntropyMarginalClock", "FractalArithmeticWeighted", "FractalFiniteInfoRenyiFlags", "FractalFiniteInfoEntropyMarginalBins", "FractalTimeActualSpatialTV", "FractalArithmeticWeightedBound", "FractalFiniteInfoEntropyBinScale", "FractalFiniteInfoEntropyQMI", "FractalFiniteInfoEntropyQMIContinuity", "FractalFiniteInfoEntropyBinMass", "FractalArithmeticWeightedStability", "FractalFiniteInfoEntropyBinKernel", "FractalFiniteInfoRenyiRect", "FractalFiniteInfoRenyiProb", "FractalFiniteInfoRenyiScalar", "FractalTimeEntropyTransfer", "FractalTimeCriticalSpatialTV", "FractalArithmeticWeightedLimit", "FractalFiniteInfoEntropyPairScale", "FractalFiniteInfoRenyiTwoCuts", "FractalTimeSlowEntropy", "FractalArithmeticWeightedPhysical", "FractalFiniteInfoEntropyTailBins", "FractalFiniteInfoRenyiBounds", "FractalArithmeticWeightedAC", "FractalFiniteInfoEntropyLogBins", "FractalFiniteInfoEntropyLogMass", "FractalFiniteInfoEntropyLogPhysical", "FractalFiniteInfoEntropyLogEndpoint", "FractalTimeGroupedSpatialTV", "FractalFiniteInfoEntropyBinPositive", "FractalFiniteInfoRenyiLimits", "FractalFiniteInfoRenyiShannon", "FractalTimeReadoutIdentities", "FractalFiniteInfoEntropyBinOccupancy", "FractalFiniteInfoRenyiHighLimit", "FractalFiniteInfoRenyiShannonBounds", "FractalTimePrefixTrace", "FractalFiniteInfoEntropyBinCLT", "FractalFiniteInfoRenyiShannonSqueeze", "FractalFiniteInfoEntropyBinTolerance", "FractalFiniteInfoRenyiShannonLimit", "FractalFiniteInfoEntropyCriticalLimit", "FractalFiniteInfoEntropyMarginalLimit", "FractalArithmeticVisible", "FractalTimePrefixSector", "FractalFiniteInfoEntropyNormalSum", "FractalFiniteInfoRenyiMeasurable", "FractalFiniteInfoRenyiLatticeBound", "FractalFiniteInfoRenyiHighSpectral", "FractalTimeSlowEntropyActual", "FractalTimePrefixCLT", "FractalFiniteInfoEntropyJointPhysical", "FractalFiniteInfoRenyiSpectral", "FractalArithmeticTraceNorm", "FractalTimeCriticalSlowEntropy", "FractalTimePrefixLimit", "FractalFiniteInfoEntropyJointLimit", "FractalArithmeticTraceLimit", "FractalFiniteInfoRenyiIIDExp", "FractalFiniteInfoEntropyWordGrouping", "FractalArithmeticTraceBounds", "FractalFiniteInfoRenyiIIDSpectral", "FractalFiniteInfoEntropyWordScale", "FractalArithmeticTraceCesaro", "FractalFiniteInfoEntropyWordJoint", "FractalArithmeticTraceProfile", "FractalTimeSpatialEndpoint", "FractalFiniteInfoEntropyDepthScale", "FractalFiniteInfoRenyiPhysicalBins", "FractalFiniteInfoRenyiShannonEventual", "FractalTimeEmpiricalSampling", "FractalTimeTraceEndpoint", "FractalFiniteInfoEntropyStrongQMI", "FractalFiniteInfoRenyiPhysicalHigh", "FractalFiniteInfoRenyiFastMean", "FractalTimeEmpiricalMoments", "FractalTimeEmpiricalApprox", "FractalTimeRationalTrace", "FractalFiniteInfoEntropyAlgebraicQMI", "FractalFiniteInfoRenyiPurityIntegrable", "FractalTimeEmpiricalWeak", "FractalTimeEmpiricalPrior", "FractalFiniteInfoEntropyCutNorm", "FractalFiniteInfoRenyiPhysicalLow", "FractalTimeEmpiricalActual", "FractalTimeACReturn", "FractalFiniteInfoEntropyVisibleQMI", "FractalArithmeticSmoothProbability", "FractalTimeTypeCount", "FractalFiniteInfoRenyiConditional", "FractalFiniteInfoRenyiBinGeometry", "FractalFiniteInfoRenyiPhysicalFastTail", "FractalTimeReturnEndpoint", "FractalFiniteInfoEntropyWordContinuity", "FractalArithmeticClockApprox", "FractalFiniteInfoRenyiBinCLT", "FractalTimeTypeEntropy", "FractalFiniteInfoEntropyClockTransfer", "FractalArithmeticClockConvergence", "FractalTimeFastEntropy", "FractalFiniteInfoRenyiPhysicalShannon", "FractalFiniteInfoEntropyClockCommon", "FractalFiniteInfoEntropyACQMI", "FractalFiniteInfoEntropyQMINormalization", "FractalFiniteInfoEntropyGraphQMI", "FractalTimeGraphReadout", "FractalTimeGraphClock", "FractalFiniteInfoEntropyLocalUnitary", "FractalArithmeticVisiblePurity", "FractalFiniteInfoRenyiPhysicalAC", "FractalFiniteInfoRenyiWordGrouping", "FractalFiniteInfoRenyiWordError", "FractalTimeHybridEntropyRate", "FractalTimeActualEntropyRate", "FractalTimeSlowEmpirical", "FractalTimeHybridEmpirical", "FractalTimeActualEntropyEndpoint", "FractalTimeVisibleZero", "FractalTimeVisibleZeroPhysical", "FractalFiniteInfoRenyiWordSpectral", "FractalTimeInvisiblePrior", "FractalTimeInvisibleReadout", "FractalTimeInvisibleEndpoint", "FractalTimeGraphCesaro", "FractalTimeFullPrefix", "FractalTimeGraphFinal", "FractalTimeInvisiblePrefix", "FractalFiniteInfoRenyiStrongWord", "FractalFiniteInfoRenyiRealLog", "FractalFiniteInfoEntropyPureUnitary", "FractalFiniteInfoRenyiRepair", "FractalFiniteInfoRenyiVisible", "FractalTimeVisibleZeroPrefix", "FractalFiniteInfoEntropyPhysicalPure", "FractalFiniteInfoRenyiActualGraph"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "Matveev"
+git = "https://github.com/jcobosmeta/lean-matveev-theorem"
+rev = "4ecdc9f1dc6bac40a7f61ca41f620b176704e550"
+
+[[lean_lib]]
+name = "CyclePilotMatrix"
+
+[[lean_lib]]
+name = "FractalProduct"
+
+[[lean_lib]]
+name = "FractalCesaro"
+
+[[lean_lib]]
+name = "FractalPhysical"
+
+[[lean_lib]]
+name = "FractalCollision"
+
+[[lean_lib]]
+name = "FractalBridge"
+
+[[lean_lib]]
+name = "FractalPurity"
+
+[[lean_lib]]
+name = "FractalCoarse"
+
+[[lean_lib]]
+name = "FractalHaar"
+
+[[lean_lib]]
+name = "FractalHaarPhysical"
+
+[[lean_lib]]
+name = "FractalSpectral"
+
+[[lean_lib]]
+name = "FractalNormalization"
+
+[[lean_lib]]
+name = "FractalC4Gap"
+
+[[lean_lib]]
+name = "FractalEmpirical"
+
+[[lean_lib]]
+name = "FractalTest"
+
+[[lean_lib]]
+name = "FractalMixture"
+
+[[lean_lib]]
+name = "FractalMixtureLimit"
+
+[[lean_lib]]
+name = "FractalPhysicalLimit"
+
+[[lean_lib]]
+name = "FractalNoAtom"
+
+[[lean_lib]]
+name = "FractalPhaseAnalytic"
+
+[[lean_lib]]
+name = "FractalRowLimit"
+
+[[lean_lib]]
+name = "FractalPhaseRigidity"
+
+[[lean_lib]]
+name = "FractalGroupedOrbit"
+
+[[lean_lib]]
+name = "FractalPerron"
+
+[[lean_lib]]
+name = "FractalMarginal"
+
+[[lean_lib]]
+name = "FractalAllStarts"
+
+[[lean_lib]]
+name = "FractalReturnRate"
+
+[[lean_lib]]
+name = "FractalRenyiHigh"
+
+[[lean_lib]]
+name = "FractalTypes"
+
+[[lean_lib]]
+name = "FractalRenyiLow"
+
+[[lean_lib]]
+name = "FractalEntropyFinite"
+
+[[lean_lib]]
+name = "FractalShannon"
+
+[[lean_lib]]
+name = "FractalRankReturn"
+
+[[lean_lib]]
+name = "FractalCharacteristicPeak"
+
+[[lean_lib]]
+name = "FractalDensitySpectrum"
+
+[[lean_lib]]
+name = "FractalDensityMarginals"
+
+[[lean_lib]]
+name = "FractalWindowKernel"
+
+[[lean_lib]]
+name = "FractalLatticeMoment"
+
+[[lean_lib]]
+name = "FractalInformationBounds"
+
+[[lean_lib]]
+name = "FractalLatticeEntropy"
+
+[[lean_lib]]
+name = "FractalSignedLattice"
+
+[[lean_lib]]
+name = "FractalC4SignedGrid"
+
+[[lean_lib]]
+name = "FractalIIDMoments"
+
+[[lean_lib]]
+name = "FractalCollisionEntropy"
+
+[[lean_lib]]
+name = "FractalLaplace"
+
+[[lean_lib]]
+name = "FractalGaussian"
+
+[[lean_lib]]
+name = "FractalFourierCube"
+
+[[lean_lib]]
+name = "FractalRatioLattice"
+
+[[lean_lib]]
+name = "FractalLocalLimit"
+
+[[lean_lib]]
+name = "FractalLogBasis"
+
+[[lean_lib]]
+name = "FractalT3"
+
+[[lean_lib]]
+name = "FractalEnergyEntropy"
+
+[[lean_lib]]
+name = "FractalCut"
+
+[[lean_lib]]
+name = "FractalMutualLimit"
+
+[[lean_lib]]
+name = "FractalSeparable"
+
+[[lean_lib]]
+name = "FractalC4Limit"
+
+[[lean_lib]]
+name = "FractalSwitchCollision"
+
+[[lean_lib]]
+name = "FractalSwitchBounds"
+
+[[lean_lib]]
+name = "FractalSwitchReturn"
+
+[[lean_lib]]
+name = "FractalMatching"
+
+[[lean_lib]]
+name = "FractalQuarter"
+
+[[lean_lib]]
+name = "FractalSwitchClock"
+
+[[lean_lib]]
+name = "FractalOddWitness"
+
+[[lean_lib]]
+name = "FractalLag"
+
+[[lean_lib]]
+name = "FractalForce"
+
+[[lean_lib]]
+name = "FractalClockSeparation"
+
+[[lean_lib]]
+name = "FractalFourModes"
+
+[[lean_lib]]
+name = "FractalPairMass"
+
+[[lean_lib]]
+name = "FractalPairEntropy"
+
+[[lean_lib]]
+name = "FractalSwitchEntropy"
+
+[[lean_lib]]
+name = "FractalSwitchPointwise"
+
+[[lean_lib]]
+name = "FractalSwitchPhysicalPointwise"
+
+[[lean_lib]]
+name = "FractalPolynomialBound"
+
+[[lean_lib]]
+name = "FractalC4Sectors"
+
+[[lean_lib]]
+name = "FractalC4Relative"
+
+[[lean_lib]]
+name = "FractalSwitchRelativeLimit"
+
+[[lean_lib]]
+name = "FractalSwitchSlotRatio"
+
+[[lean_lib]]
+name = "FractalSwitchLocalTransfer"
+
+[[lean_lib]]
+name = "FractalCylinderMarginal"
+
+[[lean_lib]]
+name = "FractalCylinderLimit"
+
+[[lean_lib]]
+name = "FractalTimeGrouping"
+
+[[lean_lib]]
+name = "FractalTimeShell"
+
+[[lean_lib]]
+name = "FractalTimePhysical"
+
+[[lean_lib]]
+name = "FractalOverlapChernoff"
+
+[[lean_lib]]
+name = "FractalOverlapFisher"
+
+[[lean_lib]]
+name = "FractalOverlapAnnuli"
+
+[[lean_lib]]
+name = "FractalLatentCircle"
+
+[[lean_lib]]
+name = "FractalLatentExponent"
+
+[[lean_lib]]
+name = "FractalLatentRange"
+
+[[lean_lib]]
+name = "FractalFisherGeometry"
+
+[[lean_lib]]
+name = "FractalFisherHaar"
+
+[[lean_lib]]
+name = "FractalFisherLatent"
+
+[[lean_lib]]
+name = "FractalFiniteInfoPurity"
+
+[[lean_lib]]
+name = "FractalFiniteInfoTiming"
+
+[[lean_lib]]
+name = "FractalFiniteInfoProfile"
+
+[[lean_lib]]
+name = "FractalFiniteInfoGap"
+
+[[lean_lib]]
+name = "FractalFiniteInfoGapTransfer"
+
+[[lean_lib]]
+name = "FractalCylinderMeasure"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEndToEnd"
+
+[[lean_lib]]
+name = "FractalFisherC5"
+
+[[lean_lib]]
+name = "FractalLatentLogIntegral"
+
+[[lean_lib]]
+name = "FractalOverlapLikelihood"
+
+[[lean_lib]]
+name = "FractalSymbolicHausdorffUpper"
+
+[[lean_lib]]
+name = "FractalTimeCLT"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRectangles"
+
+[[lean_lib]]
+name = "FractalFiniteInfoWeakMin"
+
+[[lean_lib]]
+name = "FractalFisherC5Jacobian"
+
+[[lean_lib]]
+name = "FractalLatentEntropy"
+
+[[lean_lib]]
+name = "FractalLatentHausdorffLower"
+
+[[lean_lib]]
+name = "FractalOverlapLikelihoodMix"
+
+[[lean_lib]]
+name = "FractalSymbolicUpperEndpoint"
+
+[[lean_lib]]
+name = "FractalTimeLogProfile"
+
+[[lean_lib]]
+name = "FractalFiniteInfoAtoms"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropySpectrum"
+
+[[lean_lib]]
+name = "FractalFisherC5Constant"
+
+[[lean_lib]]
+name = "FractalLatentShannon"
+
+[[lean_lib]]
+name = "FractalOverlapScale"
+
+[[lean_lib]]
+name = "FractalTimeAntiConcentration"
+
+[[lean_lib]]
+name = "FractalTimeLocalLeak"
+
+[[lean_lib]]
+name = "FractalFiniteInfoBlockProfile"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyGram"
+
+[[lean_lib]]
+name = "FractalFisherLocalVolume"
+
+[[lean_lib]]
+name = "FractalOverlapLower"
+
+[[lean_lib]]
+name = "FractalOverlapSqueeze"
+
+[[lean_lib]]
+name = "FractalFiniteInfoScaledCLT"
+
+[[lean_lib]]
+name = "FractalFisherC5Local"
+
+[[lean_lib]]
+name = "FractalOverlapUpper"
+
+[[lean_lib]]
+name = "FractalFiniteInfoWordProfile"
+
+[[lean_lib]]
+name = "FractalFisherLocalSmall"
+
+[[lean_lib]]
+name = "FractalOverlapSharp"
+
+[[lean_lib]]
+name = "FractalFisherGlobal"
+
+[[lean_lib]]
+name = "FractalOverlapRegularVariation"
+
+[[lean_lib]]
+name = "FractalFisherC5Global"
+
+[[lean_lib]]
+name = "FractalOverlapPowerBall"
+
+[[lean_lib]]
+name = "FractalOverlapC4"
+
+[[lean_lib]]
+name = "FractalOverlapC4Constant"
+
+[[lean_lib]]
+name = "FractalArithmeticPowers"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyRenyi"
+
+[[lean_lib]]
+name = "FractalFisherC5Arithmetic"
+
+[[lean_lib]]
+name = "FractalFisherC5Prior"
+
+[[lean_lib]]
+name = "FractalLatentHausdorffBernoulli"
+
+[[lean_lib]]
+name = "FractalOverlapPowerConstant"
+
+[[lean_lib]]
+name = "FractalOverlapRVLog"
+
+[[lean_lib]]
+name = "FractalSymbolicPhysical"
+
+[[lean_lib]]
+name = "FractalTimeReturn"
+
+[[lean_lib]]
+name = "FractalArithmeticPhysical"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMixture"
+
+[[lean_lib]]
+name = "FractalFisherC5Physical"
+
+[[lean_lib]]
+name = "FractalLatentHausdorffEndpoint"
+
+[[lean_lib]]
+name = "FractalOverlapRVFull"
+
+[[lean_lib]]
+name = "FractalArithmeticLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyConcavity"
+
+[[lean_lib]]
+name = "FractalFisherC5Actual"
+
+[[lean_lib]]
+name = "FractalOverlapRVEndpoint"
+
+[[lean_lib]]
+name = "FractalSwitchSpectrum"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyFlags"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyPartition"
+
+[[lean_lib]]
+name = "FractalFisherC5Semantics"
+
+[[lean_lib]]
+name = "FractalArithmeticReturn"
+
+[[lean_lib]]
+name = "FractalArithmeticRatio"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyContinuity"
+
+[[lean_lib]]
+name = "FractalTimeBlockMatch"
+
+[[lean_lib]]
+name = "FractalTimeSlowBlock"
+
+[[lean_lib]]
+name = "FractalTimeBallSize"
+
+[[lean_lib]]
+name = "FractalTimeHamming"
+
+[[lean_lib]]
+name = "FractalOverlapC5"
+
+[[lean_lib]]
+name = "FractalArithmeticPolynomial"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyError"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMixedFlags"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMixedBlocks"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyTimingDensity"
+
+[[lean_lib]]
+name = "FractalArithmeticGroupedPoly"
+
+[[lean_lib]]
+name = "FractalArithmeticField"
+
+[[lean_lib]]
+name = "FractalTimeWordLeak"
+
+[[lean_lib]]
+name = "FractalTimeLawStability"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyDensityBounds"
+
+[[lean_lib]]
+name = "FractalArithmeticDepth"
+
+[[lean_lib]]
+name = "FractalTimeWordConcentration"
+
+[[lean_lib]]
+name = "FractalTimeLawSmooth"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyGrouping"
+
+[[lean_lib]]
+name = "FractalTimeLawMoments"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyTimedBlocks"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyThreshold"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyTruncation"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyScale"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMarginals"
+
+[[lean_lib]]
+name = "FractalArithmeticSpectrum"
+
+[[lean_lib]]
+name = "FractalArithmeticMatveev"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyCommonMass"
+
+[[lean_lib]]
+name = "FractalArithmeticMatveevPhysical"
+
+[[lean_lib]]
+name = "FractalArithmeticMatveevGrouping"
+
+[[lean_lib]]
+name = "FractalArithmeticMatveevT6"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyClockContinuity"
+
+[[lean_lib]]
+name = "FractalArithmeticMatveevGeneral"
+
+[[lean_lib]]
+name = "FractalTimeTVLimit"
+
+[[lean_lib]]
+name = "FractalTimeDephasedWord"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMarginalClock"
+
+[[lean_lib]]
+name = "FractalArithmeticWeighted"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiFlags"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMarginalBins"
+
+[[lean_lib]]
+name = "FractalTimeActualSpatialTV"
+
+[[lean_lib]]
+name = "FractalArithmeticWeightedBound"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinScale"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyQMI"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyQMIContinuity"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinMass"
+
+[[lean_lib]]
+name = "FractalArithmeticWeightedStability"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinKernel"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiRect"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiProb"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiScalar"
+
+[[lean_lib]]
+name = "FractalTimeEntropyTransfer"
+
+[[lean_lib]]
+name = "FractalTimeCriticalSpatialTV"
+
+[[lean_lib]]
+name = "FractalArithmeticWeightedLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyPairScale"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiTwoCuts"
+
+[[lean_lib]]
+name = "FractalTimeSlowEntropy"
+
+[[lean_lib]]
+name = "FractalArithmeticWeightedPhysical"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyTailBins"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiBounds"
+
+[[lean_lib]]
+name = "FractalArithmeticWeightedAC"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyLogBins"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyLogMass"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyLogPhysical"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyLogEndpoint"
+
+[[lean_lib]]
+name = "FractalTimeGroupedSpatialTV"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinPositive"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiLimits"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiShannon"
+
+[[lean_lib]]
+name = "FractalTimeReadoutIdentities"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinOccupancy"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiHighLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiShannonBounds"
+
+[[lean_lib]]
+name = "FractalTimePrefixTrace"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinCLT"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiShannonSqueeze"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyBinTolerance"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiShannonLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyCriticalLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyMarginalLimit"
+
+[[lean_lib]]
+name = "FractalArithmeticVisible"
+
+[[lean_lib]]
+name = "FractalTimePrefixSector"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyNormalSum"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiMeasurable"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiLatticeBound"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiHighSpectral"
+
+[[lean_lib]]
+name = "FractalTimeSlowEntropyActual"
+
+[[lean_lib]]
+name = "FractalTimePrefixCLT"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyJointPhysical"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiSpectral"
+
+[[lean_lib]]
+name = "FractalArithmeticTraceNorm"
+
+[[lean_lib]]
+name = "FractalTimeCriticalSlowEntropy"
+
+[[lean_lib]]
+name = "FractalTimePrefixLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyJointLimit"
+
+[[lean_lib]]
+name = "FractalArithmeticTraceLimit"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiIIDExp"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyWordGrouping"
+
+[[lean_lib]]
+name = "FractalArithmeticTraceBounds"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiIIDSpectral"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyWordScale"
+
+[[lean_lib]]
+name = "FractalArithmeticTraceCesaro"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyWordJoint"
+
+[[lean_lib]]
+name = "FractalArithmeticTraceProfile"
+
+[[lean_lib]]
+name = "FractalTimeSpatialEndpoint"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyDepthScale"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalBins"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiShannonEventual"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalSampling"
+
+[[lean_lib]]
+name = "FractalTimeTraceEndpoint"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyStrongQMI"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalHigh"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiFastMean"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalMoments"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalApprox"
+
+[[lean_lib]]
+name = "FractalTimeRationalTrace"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyAlgebraicQMI"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPurityIntegrable"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalWeak"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalPrior"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyCutNorm"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalLow"
+
+[[lean_lib]]
+name = "FractalTimeEmpiricalActual"
+
+[[lean_lib]]
+name = "FractalTimeACReturn"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyVisibleQMI"
+
+[[lean_lib]]
+name = "FractalArithmeticSmoothProbability"
+
+[[lean_lib]]
+name = "FractalTimeTypeCount"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiConditional"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiBinGeometry"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalFastTail"
+
+[[lean_lib]]
+name = "FractalTimeReturnEndpoint"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyWordContinuity"
+
+[[lean_lib]]
+name = "FractalArithmeticClockApprox"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiBinCLT"
+
+[[lean_lib]]
+name = "FractalTimeTypeEntropy"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyClockTransfer"
+
+[[lean_lib]]
+name = "FractalArithmeticClockConvergence"
+
+[[lean_lib]]
+name = "FractalTimeFastEntropy"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalShannon"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyClockCommon"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyACQMI"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyQMINormalization"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyGraphQMI"
+
+[[lean_lib]]
+name = "FractalTimeGraphReadout"
+
+[[lean_lib]]
+name = "FractalTimeGraphClock"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyLocalUnitary"
+
+[[lean_lib]]
+name = "FractalArithmeticVisiblePurity"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiPhysicalAC"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiWordGrouping"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiWordError"
+
+[[lean_lib]]
+name = "FractalTimeHybridEntropyRate"
+
+[[lean_lib]]
+name = "FractalTimeActualEntropyRate"
+
+[[lean_lib]]
+name = "FractalTimeSlowEmpirical"
+
+[[lean_lib]]
+name = "FractalTimeHybridEmpirical"
+
+[[lean_lib]]
+name = "FractalTimeActualEntropyEndpoint"
+
+[[lean_lib]]
+name = "FractalTimeVisibleZero"
+
+[[lean_lib]]
+name = "FractalTimeVisibleZeroPhysical"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiWordSpectral"
+
+[[lean_lib]]
+name = "FractalTimeInvisiblePrior"
+
+[[lean_lib]]
+name = "FractalTimeInvisibleReadout"
+
+[[lean_lib]]
+name = "FractalTimeInvisibleEndpoint"
+
+[[lean_lib]]
+name = "FractalTimeGraphCesaro"
+
+[[lean_lib]]
+name = "FractalTimeFullPrefix"
+
+[[lean_lib]]
+name = "FractalTimeGraphFinal"
+
+[[lean_lib]]
+name = "FractalTimeInvisiblePrefix"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiStrongWord"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiRealLog"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyPureUnitary"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiRepair"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiVisible"
+
+[[lean_lib]]
+name = "FractalTimeVisibleZeroPrefix"
+
+[[lean_lib]]
+name = "FractalFiniteInfoEntropyPhysicalPure"
+
+[[lean_lib]]
+name = "FractalFiniteInfoRenyiActualGraph"

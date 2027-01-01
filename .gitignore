@@ -1,0 +1,7 @@
+.lake/
+*.olean
+*.ilean
+*.ir
+*.aux
+__pycache__/
+verification-local/

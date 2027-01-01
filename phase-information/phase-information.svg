@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" width="1120" height="700">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Georgia, STIXGeneral, serif" fill="#253746">
+<text x="560" y="29" font-size="24" text-anchor="middle" font-weight="bold">Phase geometry determines observable information and near-uniform probability</text>
+<text x="560" y="52" font-size="15" text-anchor="middle" >Actual Cesàro probability distributions of strong graph powers • no vertex enumeration</text>
+<text x="69" y="74" font-size="17" text-anchor="start" font-weight="bold">(a) Ordinary graphs: information gained per doubling</text>
+<line x1="72" y1="308" x2="512" y2="308" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="313" font-size="12" text-anchor="end" >0</text>
+<line x1="72" y1="260.17391304347825" x2="512" y2="260.17391304347825" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="265.17391304347825" font-size="12" text-anchor="end" >0.25</text>
+<line x1="72" y1="212.3478260869565" x2="512" y2="212.3478260869565" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="217.3478260869565" font-size="12" text-anchor="end" >0.5</text>
+<line x1="72" y1="164.52173913043478" x2="512" y2="164.52173913043478" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="169.52173913043478" font-size="12" text-anchor="end" >0.75</text>
+<line x1="72" y1="116.69565217391303" x2="512" y2="116.69565217391303" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="121.69565217391303" font-size="12" text-anchor="end" >1</text>
+<line x1="72" y1="308" x2="72" y2="313" stroke="#253746" stroke-width="1" />
+<text x="72" y="327" font-size="12" text-anchor="middle" >16</text>
+<line x1="145.33333333333331" y1="308" x2="145.33333333333331" y2="313" stroke="#253746" stroke-width="1" />
+<text x="145.33333333333331" y="327" font-size="12" text-anchor="middle" >32</text>
+<line x1="218.66666666666666" y1="308" x2="218.66666666666666" y2="313" stroke="#253746" stroke-width="1" />
+<text x="218.66666666666666" y="327" font-size="12" text-anchor="middle" >64</text>
+<line x1="292" y1="308" x2="292" y2="313" stroke="#253746" stroke-width="1" />
+<text x="292" y="327" font-size="12" text-anchor="middle" >128</text>
+<line x1="365.3333333333333" y1="308" x2="365.3333333333333" y2="313" stroke="#253746" stroke-width="1" />
+<text x="365.3333333333333" y="327" font-size="12" text-anchor="middle" >256</text>
+<line x1="438.6666666666667" y1="308" x2="438.6666666666667" y2="313" stroke="#253746" stroke-width="1" />
+<text x="438.6666666666667" y="327" font-size="12" text-anchor="middle" >512</text>
+<line x1="512" y1="308" x2="512" y2="313" stroke="#253746" stroke-width="1" />
+<text x="512" y="327" font-size="12" text-anchor="middle" >1024</text>
+<line x1="72" y1="88" x2="72" y2="308" stroke="#253746" stroke-width="1" />
+<line x1="72" y1="308" x2="512" y2="308" stroke="#253746" stroke-width="1" />
+<text x="292" y="348" font-size="14" text-anchor="middle" >Depth k</text>
+<line x1="72" y1="212.3478260869565" x2="512" y2="212.3478260869565" stroke="#128080" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="72" y1="116.69565217391303" x2="512" y2="116.69565217391303" stroke="#b96025" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M72.00,197.80 L145.33,204.76 L218.67,209.89 L292.00,211.46 L365.33,211.95 L438.67,212.16 L512.00,212.26" fill="none" stroke="#128080" stroke-width="1.8" stroke-dasharray="6 4"/>
+
+<circle cx="72" cy="197.80208243285762" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="145.33333333333331" cy="204.76147478573037" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="218.66666666666666" cy="209.88524174138098" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="292" cy="211.45981146136927" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="365.3333333333333" cy="211.9514514166408" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="438.6666666666667" cy="212.15935269484658" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="512" cy="212.25583815657384" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<path d="M72.00,233.93 L145.33,228.04 L218.67,223.96 L292.00,221.11 L365.33,219.07 L438.67,217.58 L512.00,216.46" fill="none" stroke="#128080" stroke-width="1.8" />
+
+<circle cx="72" cy="233.93143917462885" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="145.33333333333331" cy="228.04240331917106" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="218.66666666666666" cy="223.96392543307763" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="292" cy="221.10989224880868" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="365.3333333333333" cy="219.06986687732794" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="438.6666666666667" cy="217.5754739940872" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="512" cy="216.45639685152264" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<path d="M72.00,94.67 L145.33,101.61 L218.67,111.03 L292.00,114.67" fill="none" stroke="#b96025" stroke-width="1.8" stroke-dasharray="6 4"/>
+
+<circle cx="72" cy="94.66770913893814" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="145.33333333333331" cy="101.612461194829" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="218.66666666666666" cy="111.02903075663482" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="292" cy="114.67111749359526" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<path d="M72.00,215.63 L145.33,185.47 L218.67,164.94 L292.00,152.73" fill="none" stroke="#b96025" stroke-width="1.8" />
+
+<circle cx="72" cy="215.62705474708235" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="145.33333333333331" cy="185.47147194874736" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="218.66666666666666" cy="164.94359633357823" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="292" cy="152.7303514299154" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<line x1="327" y1="229" x2="353" y2="229" stroke="#128080" stroke-width="2" />
+<text x="359" y="233" font-size="12" text-anchor="start" >C4 position</text>
+<line x1="327" y1="247" x2="353" y2="247" stroke="#128080" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="359" y="251" font-size="12" text-anchor="start" >C4 quantum</text>
+<line x1="327" y1="265" x2="353" y2="265" stroke="#b96025" stroke-width="2" />
+<text x="359" y="269" font-size="12" text-anchor="start" >C5 position</text>
+<line x1="327" y1="283" x2="353" y2="283" stroke="#b96025" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="359" y="287" font-size="12" text-anchor="start" >C5 quantum</text>
+<text x="627" y="74" font-size="17" text-anchor="start" font-weight="bold">(b) Hidden phase: rank loss and restoration</text>
+<line x1="630" y1="308" x2="1070" y2="308" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="313" font-size="12" text-anchor="end" >0</text>
+<line x1="630" y1="257.2307692307692" x2="1070" y2="257.2307692307692" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="262.2307692307692" font-size="12" text-anchor="end" >0.15</text>
+<line x1="630" y1="223.3846153846154" x2="1070" y2="223.3846153846154" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="228.3846153846154" font-size="12" text-anchor="end" >0.25</text>
+<line x1="630" y1="189.53846153846155" x2="1070" y2="189.53846153846155" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="194.53846153846155" font-size="12" text-anchor="end" >0.35</text>
+<line x1="630" y1="138.76923076923077" x2="1070" y2="138.76923076923077" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="143.76923076923077" font-size="12" text-anchor="end" >0.5</text>
+<line x1="630" y1="88" x2="1070" y2="88" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="93" font-size="12" text-anchor="end" >0.65</text>
+<line x1="630" y1="308" x2="630" y2="313" stroke="#253746" stroke-width="1" />
+<text x="630" y="327" font-size="12" text-anchor="middle" >32</text>
+<line x1="703.3333333333334" y1="308" x2="703.3333333333334" y2="313" stroke="#253746" stroke-width="1" />
+<text x="703.3333333333334" y="327" font-size="12" text-anchor="middle" >64</text>
+<line x1="776.6666666666666" y1="308" x2="776.6666666666666" y2="313" stroke="#253746" stroke-width="1" />
+<text x="776.6666666666666" y="327" font-size="12" text-anchor="middle" >128</text>
+<line x1="850" y1="308" x2="850" y2="313" stroke="#253746" stroke-width="1" />
+<text x="850" y="327" font-size="12" text-anchor="middle" >256</text>
+<line x1="923.3333333333333" y1="308" x2="923.3333333333333" y2="313" stroke="#253746" stroke-width="1" />
+<text x="923.3333333333333" y="327" font-size="12" text-anchor="middle" >512</text>
+<line x1="996.6666666666667" y1="308" x2="996.6666666666667" y2="313" stroke="#253746" stroke-width="1" />
+<text x="996.6666666666667" y="327" font-size="12" text-anchor="middle" >1024</text>
+<line x1="1070" y1="308" x2="1070" y2="313" stroke="#253746" stroke-width="1" />
+<text x="1070" y="327" font-size="12" text-anchor="middle" >2048</text>
+<line x1="630" y1="88" x2="630" y2="308" stroke="#253746" stroke-width="1" />
+<line x1="630" y1="308" x2="1070" y2="308" stroke="#253746" stroke-width="1" />
+<text x="850" y="348" font-size="14" text-anchor="middle" >Depth k (signed Hamiltonian example)</text>
+<line x1="630" y1="138.76923076923077" x2="1070" y2="138.76923076923077" stroke="#193b58" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="630" y1="223.3846153846154" x2="1070" y2="223.3846153846154" stroke="#b96025" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M630.00,242.80 L703.33,236.78 L776.67,232.62 L850.00,229.78 L923.33,227.83 L996.67,226.48 L1070.00,225.55" fill="none" stroke="#b96025" stroke-width="1.8" />
+
+<circle cx="630" cy="242.8033656594404" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="703.3333333333334" cy="236.77549160173498" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="776.6666666666666" cy="232.6199558167378" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="850" cy="229.77508498093556" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="923.3333333333333" cy="227.82506083269342" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="996.6666666666667" cy="226.48235435296772" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="1070" cy="225.55293159958018" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<path d="M630.00,194.67 L703.33,177.61 L776.67,165.55 L850.00,157.24 L923.33,151.55 L996.67,147.65 L1070.00,144.96" fill="none" stroke="#128080" stroke-width="1.8" />
+
+<circle cx="630" cy="194.6729058197808" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="703.3333333333334" cy="177.6067313188808" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="776.6666666666666" cy="165.55098320347085" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="850" cy="157.23991163347384" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="923.3333333333333" cy="151.5501699618711" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="996.6666666666667" cy="147.65012166538685" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="1070" cy="144.9647087059354" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<path d="M630.00,137.32 L703.33,138.52 L776.67,138.71 L850.00,138.76 L923.33,138.77 L996.67,138.77 L1070.00,138.77" fill="none" stroke="#193b58" stroke-width="1.8" stroke-dasharray="6 4"/>
+
+<circle cx="630" cy="137.31937270459625" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="703.3333333333334" cy="138.51687754186017" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="776.6666666666666" cy="138.71247436414023" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="850" cy="138.75565248031305" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="923.3333333333333" cy="138.76590557046637" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="996.6666666666667" cy="138.7684077560456" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<circle cx="1070" cy="138.76902601977184" r="3" fill="white" stroke="#193b58" stroke-width="1.7"/>
+<line x1="810" y1="232" x2="836" y2="232" stroke="#b96025" stroke-width="2" />
+<text x="842" y="236" font-size="12" text-anchor="start" >One position preparation</text>
+<line x1="810" y1="250" x2="836" y2="250" stroke="#128080" stroke-width="2" />
+<text x="842" y="254" font-size="12" text-anchor="start" >Two preparations</text>
+<line x1="810" y1="268" x2="836" y2="268" stroke="#193b58" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="842" y="272" font-size="12" text-anchor="start" >Quantum</text>
+<text x="69" y="382" font-size="17" text-anchor="start" font-weight="bold">(c) C4: singular flat phase</text>
+<line x1="72" y1="591.5555555555555" x2="512" y2="591.5555555555555" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="596.5555555555555" font-size="12" text-anchor="end" >0.4</text>
+<line x1="72" y1="542.6666666666666" x2="512" y2="542.6666666666666" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="547.6666666666666" font-size="12" text-anchor="end" >0.5</text>
+<line x1="72" y1="493.7777777777778" x2="512" y2="493.7777777777778" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="498.7777777777778" font-size="12" text-anchor="end" >0.6</text>
+<line x1="72" y1="444.8888888888889" x2="512" y2="444.8888888888889" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="449.8888888888889" font-size="12" text-anchor="end" >0.7</text>
+<line x1="72" y1="396" x2="512" y2="396" stroke="#e0e8ed" stroke-width="1" />
+<text x="62" y="401" font-size="12" text-anchor="end" >0.8</text>
+<line x1="72" y1="616" x2="72" y2="621" stroke="#253746" stroke-width="1" />
+<text x="72" y="635" font-size="12" text-anchor="middle" >4</text>
+<line x1="182" y1="616" x2="182" y2="621" stroke="#253746" stroke-width="1" />
+<text x="182" y="635" font-size="12" text-anchor="middle" >16</text>
+<line x1="292" y1="616" x2="292" y2="621" stroke="#253746" stroke-width="1" />
+<text x="292" y="635" font-size="12" text-anchor="middle" >64</text>
+<line x1="402" y1="616" x2="402" y2="621" stroke="#253746" stroke-width="1" />
+<text x="402" y="635" font-size="12" text-anchor="middle" >256</text>
+<line x1="512" y1="616" x2="512" y2="621" stroke="#253746" stroke-width="1" />
+<text x="512" y="635" font-size="12" text-anchor="middle" >1024</text>
+<line x1="72" y1="396" x2="72" y2="616" stroke="#253746" stroke-width="1" />
+<line x1="72" y1="616" x2="512" y2="616" stroke="#253746" stroke-width="1" />
+<text x="292" y="656" font-size="14" text-anchor="middle" >Depth k</text>
+<line x1="72" y1="588.2488022492411" x2="512" y2="588.2488022492411" stroke="#193b58" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M72.00,433.01 L127.00,459.81 L182.00,483.51 L237.00,498.14 L292.00,510.96 L347.00,520.38 L402.00,527.70 L457.00,533.60 L512.00,538.33" fill="none" stroke="#128080" stroke-width="1.8" />
+
+<circle cx="72" cy="433.0148740905171" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="127" cy="459.80930679958567" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="182" cy="483.51010081892866" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="237" cy="498.1417698148867" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="292" cy="510.95734610441286" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="347" cy="520.3810876974162" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="402" cy="527.6983830824172" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="457" cy="533.5995332799299" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<circle cx="512" cy="538.3306490077284" r="3" fill="white" stroke="#128080" stroke-width="1.7"/>
+<text x="88" y="420" font-size="15" text-anchor="start" >Overlap / (log k / k)¹/⁴</text>
+<text x="502" y="580.2488022492411" font-size="14" text-anchor="end" >Limit 0.4068</text>
+<text x="627" y="382" font-size="17" text-anchor="start" font-weight="bold">(d) C5: four regular flat phases</text>
+<line x1="630" y1="598.258064516129" x2="1070" y2="598.258064516129" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="603.258064516129" font-size="12" text-anchor="end" >1.6</text>
+<line x1="630" y1="527.2903225806451" x2="1070" y2="527.2903225806451" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="532.2903225806451" font-size="12" text-anchor="end" >1.8</text>
+<line x1="630" y1="456.3225806451613" x2="1070" y2="456.3225806451613" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="461.3225806451613" font-size="12" text-anchor="end" >2</text>
+<line x1="630" y1="403.0967741935484" x2="1070" y2="403.0967741935484" stroke="#e0e8ed" stroke-width="1" />
+<text x="620" y="408.0967741935484" font-size="12" text-anchor="end" >2.15</text>
+<line x1="630" y1="616" x2="630" y2="621" stroke="#253746" stroke-width="1" />
+<text x="630" y="635" font-size="12" text-anchor="middle" >4</text>
+<line x1="718" y1="616" x2="718" y2="621" stroke="#253746" stroke-width="1" />
+<text x="718" y="635" font-size="12" text-anchor="middle" >8</text>
+<line x1="806" y1="616" x2="806" y2="621" stroke="#253746" stroke-width="1" />
+<text x="806" y="635" font-size="12" text-anchor="middle" >16</text>
+<line x1="894" y1="616" x2="894" y2="621" stroke="#253746" stroke-width="1" />
+<text x="894" y="635" font-size="12" text-anchor="middle" >32</text>
+<line x1="982" y1="616" x2="982" y2="621" stroke="#253746" stroke-width="1" />
+<text x="982" y="635" font-size="12" text-anchor="middle" >64</text>
+<line x1="1070" y1="616" x2="1070" y2="621" stroke="#253746" stroke-width="1" />
+<text x="1070" y="635" font-size="12" text-anchor="middle" >128</text>
+<line x1="630" y1="396" x2="630" y2="616" stroke="#253746" stroke-width="1" />
+<line x1="630" y1="616" x2="1070" y2="616" stroke="#253746" stroke-width="1" />
+<text x="850" y="656" font-size="14" text-anchor="middle" >Depth k</text>
+<line x1="630" y1="534.5977437428268" x2="1070" y2="534.5977437428268" stroke="#193b58" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M630.00,474.92 L718.00,449.96 L806.00,447.93 L894.00,446.06 L982.00,446.37 L1070.00,462.44" fill="none" stroke="#b96025" stroke-width="1.8" />
+
+<circle cx="630" cy="474.9205565909265" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="718" cy="449.9570007053161" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="806" cy="447.92559765339104" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="894" cy="446.0602901866595" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="982" cy="446.3736041108299" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<circle cx="1070" cy="462.4421240222665" r="3" fill="white" stroke="#b96025" stroke-width="1.7"/>
+<text x="650" y="418" font-size="15" text-anchor="start" >Overlap / (log k / k)</text>
+<text x="1062" y="552.5977437428268" font-size="14" text-anchor="end" >Limit 1.7794</text>
+<text x="560" y="683" font-size="14" text-anchor="middle" >Markers: numerical type sums. Horizontal lines: analytic limits. Slopes in nats per natural-log depth.</text>
+</g></svg>

@@ -1,0 +1,26 @@
+name: Independent Lean replay
+on:
+  push:
+    branches: [main]
+    paths: ['lean/**', '.github/workflows/replay.yml']
+  pull_request:
+    paths: ['lean/**', '.github/workflows/replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: |
+            ${{ runner.temp }}/quantum-lean/LeanCycleToolchain
+            ${{ runner.temp }}/quantum-lean/CycleMathlib
+          key: multifractals-lean-4.36.0-mathlib-fc4f59e-${{ runner.os }}
+      - name: Build pinned sources and independently replay all 332 modules
+        env:
+          LEAN_REPLAY_WORK: ${{ runner.temp }}/quantum-lean
+        run: bash lean/clean-replay.sh

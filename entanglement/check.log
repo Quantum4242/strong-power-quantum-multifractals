@@ -1,0 +1,7 @@
+PASS exact rectangle cancellation checks 26896
+PASS spectral finite-window purity
+PASS actual high-precision phase / numerical SVD samples
+sample 32 33 {'z': 0, 'entropy': 0.9152061689529589, 'entropy_sem': 0.02873954588402675, 'purity': 0.34419265558688794, 'purity_sem': 0.021409438632622246, 'renyi_half': 1.2097222516676418, 'renyi_two': 0.6497071412754287}
+sample 128 98 {'z': 0, 'entropy': 0.8818641082825328, 'entropy_sem': 0.014064299214225019, 'purity': 0.24892091022749518, 'purity_sem': 0.01191791828483457, 'renyi_half': 1.1448005242020476, 'renyi_two': 0.588485794318478}
+sample 512 226 {'z': 0, 'entropy': 0.8199440449283284, 'entropy_sem': 0.008237425031295794, 'purity': 0.21106572600137588, 'purity_sem': 0.005897425017441554, 'renyi_half': 1.079550156746273, 'renyi_two': 0.5034699596151725}
+sample 1024 324 {'z': 0, 'entropy': 0.7954548606338007, 'entropy_sem': 0.00846505545750073, 'purity': 0.20065004818280388, 'purity_sem': 0.007095563849219277, 'renyi_half': 1.0593320492674185, 'renyi_two': 0.46766521271957423}
